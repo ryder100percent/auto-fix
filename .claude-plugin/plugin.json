@@ -1,0 +1,16 @@
+{
+  "name": "auto-fix",
+  "version": "0.1.0",
+  "description": "Makes Claude agree on the goal and how to check it with you, look at how experts do it, then test and polish each step before showing it.",
+  "author": {
+    "name": "ryder100percent"
+  },
+  "keywords": [
+    "quality",
+    "testing",
+    "polish",
+    "review"
+  ],
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png"
+}
