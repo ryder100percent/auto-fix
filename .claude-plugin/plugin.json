@@ -1,7 +1,7 @@
 {
   "name": "auto-fix",
-  "version": "0.1.0",
-  "description": "Makes Claude agree on the goal and how to check it with you, look at how experts do it, then test and polish each step before showing it.",
+  "version": "0.2.0",
+  "description": "Makes Claude ask how simply to talk, agree on the goal, plan first and wait for \"build it\" or \"write it\", then test and polish each step before showing it.",
   "author": {
     "name": "ryder100percent"
   },
@@ -9,7 +9,8 @@
     "quality",
     "testing",
     "polish",
-    "review"
+    "review",
+    "planning"
   ],
   "license": "MIT",
   "icon": ".claude-plugin/icon.png"
