@@ -1,6 +1,6 @@
 {
   "name": "auto-fix",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Makes Claude ask how simply to talk, agree on the goal, plan first and wait for \"build it\" or \"write it\", then test and polish each step before showing it.",
   "author": {
     "name": "ryder100percent"
