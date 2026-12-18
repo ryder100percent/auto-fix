@@ -44,7 +44,11 @@ If the user says "just go" or isn't around to answer, pick the most reasonable r
 
 Before writing the plan, think through these and let the answers shape it:
 
-1. **Has anyone done something like this?** Look for existing tools, libraries, templates or well-known examples (search the web when you can). Reusing a proven approach beats inventing one, and it shows the user what "good" already looks like.
+1. **Has anyone done something like this?** Start with what auto-fix already knows:
+   - **The patterns folder** (`patterns/`, next to this file). It holds tested, reusable pieces picked by ryder100percent. Read `patterns/README.md` for the list.
+   - **The user's own library** (see step 8), if they have one and you can reach it.
+
+   Then look for existing tools, libraries, templates or well-known examples (search the web when you can). Reusing a proven approach beats inventing one, and it shows the user what "good" already looks like. If the plan reuses a pattern or a library entry, name it in the plan. Treat reused pieces as a starting point: test them like your own work in step 6.
 2. **How could this be better?** Think past the literal request: edge cases, accessibility, speed, small touches that make it pleasant to use or read.
 3. **How would an expert do it?** Picture a senior engineer, designer or editor in this field. What would they insist on that a beginner skips? Use their standards.
 
@@ -118,6 +122,38 @@ When you hand over a step, add a brief note after it, in the user's chosen style
 - **Still open:** anything you couldn't test or decide, and why.
 
 Keep it to a few lines. The user wants confidence, not a log. If there's another step, say what it is and end with the start phrase it needs (unless the bypass is on).
+
+## 8. Offer to save the reusable parts
+
+When the last step is done, look at what you made. If any part would help in a future project (a function, a component, a script, a checklist, a page layout, a prompt), ask the user once:
+
+> Want me to save the reusable parts for next time?
+
+Give these choices:
+- **Save to my library:** saves it for this user only.
+- **Save and make a shareable version:** saves it, and also makes a clean copy they can give to other people.
+- **No thanks.**
+
+If nothing is worth reusing, don't ask. If the user says "don't ask to save", stop asking for the rest of the chat.
+
+Picking a save choice is the go-ahead for that save, so it doesn't need "build it" or "write it". Never save anything without a yes to this question.
+
+### The personal library
+
+- **Where it lives:** a file named `auto-fix-library.md` in a folder the user owns, such as their project folder or a folder connected to this chat. If there's no folder you can write to, put it in a doc titled "Auto-fix library", or give it to them as a file to keep. Tell them where it is.
+- **Add, don't replace.** Add new entries at the end. Never delete or rewrite old ones unless the user asks.
+- **Each entry has:** a short name, the date, what it does, when to use it, the code or text itself, and what you tested it with.
+- **No secrets.** Before saving, remove API keys, passwords, tokens, personal details (names, emails, addresses) and private company details. Put placeholders like `YOUR_API_KEY` in their place, and say what you removed.
+- **Using it later:** in step 3 of a new project, if the user has a library you can reach, check it for entries that fit. Ask for the file or doc if you can't find it.
+
+The library belongs to the user. It stays where they put it, and auto-fix never sends it anywhere.
+
+### The shareable version
+
+- Make a clean copy of the reusable part: secrets and personal or company details removed, plus a few lines on what it does and how to use it.
+- Ask how they want to be credited (their name, a username, or anonymous), and which license to share it under (suggest MIT, the license auto-fix uses).
+- Give it to them as a file or text. **Don't post, send or upload it yourself.** They decide where it goes. Only post it if they ask you to in that moment, naming where.
+- Tell them that if they think it belongs in auto-fix, they can suggest it to ryder100percent by opening an issue at https://github.com/ryder100percent/auto-fix/issues. If it's accepted, it gets added to the patterns folder, so everyone who uses auto-fix gets it.
 
 ## Turning it off
 
