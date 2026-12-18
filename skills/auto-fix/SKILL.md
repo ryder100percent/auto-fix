@@ -61,6 +61,7 @@ The plan covers, in a few lines each:
 - **Steps:** the order you'll build in (see step 5).
 - **How you'll test it** (see step 6).
 - **Anything you can't do** (a missing permission, a tool you don't have), and what you'll do instead.
+- **Estimated time and usage:** a rough guess of how long the work will take (for example "about 5 minutes" or "15 to 30 minutes") and how much of the user's usage it will take: **light** (a few messages and tool calls, like a small fix), **medium** (a page, a short doc, a few files) or **heavy** (a full app, a long story, many files, lots of browsing or testing). Say it's a rough estimate. If the work turns out much bigger than estimated, stop and tell the user before going on.
 
 End the plan by telling the user the start phrase:
 
